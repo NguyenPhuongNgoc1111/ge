@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 3000,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3001,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3002,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3003,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3004,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3005,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3006,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3007,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3008,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3009,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3010,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3011,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3012,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3013,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3014,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3015,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3016,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3017,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3018,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3019,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3020,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3021,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3022,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3023,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3024,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3025,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3026,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3027,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3028,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3029,
+    "seed": 1,
+    "final_label": "White_Pelican"
+  },
+  {
+    "image_id": 3030,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3031,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3032,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3033,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3034,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3035,
+    "seed": 1,
+    "final_label": "Western_Wood_Pewee"
+  },
+  {
+    "image_id": 3036,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3037,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3038,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3039,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3040,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3041,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3042,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3043,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3044,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3045,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3046,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3047,
+    "seed": 1,
+    "final_label": "Eastern_Towhee"
+  },
+  {
+    "image_id": 3048,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3049,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3050,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3051,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3052,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3053,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3054,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3055,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3056,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3057,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3058,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3059,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3060,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3061,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3062,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3063,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3064,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3065,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3066,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3067,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3068,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3069,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3070,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3071,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3072,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3073,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3074,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3075,
+    "seed": 1,
+    "final_label": "Tropical_Kingbird"
+  },
+  {
+    "image_id": 3076,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3077,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3078,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3079,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3080,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3081,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3082,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3083,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 3084,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3085,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3086,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3087,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 3088,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 3089,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 3090,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3091,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3092,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3093,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3094,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3095,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3096,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3097,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3098,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3099,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  }
+]

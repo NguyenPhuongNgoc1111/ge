@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 4000,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4001,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4002,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4003,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4004,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4005,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 4006,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4007,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4008,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4009,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4010,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4011,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4012,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4013,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4014,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4015,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4016,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4017,
+    "seed": 1,
+    "final_label": "Cape_Glossy_Starling"
+  },
+  {
+    "image_id": 4018,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4019,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4020,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4021,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4022,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4023,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4024,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4025,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4026,
+    "seed": 1,
+    "final_label": "Tree_Swallow"
+  },
+  {
+    "image_id": 4027,
+    "seed": 1,
+    "final_label": "Gray_Catbird"
+  },
+  {
+    "image_id": 4028,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4029,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4030,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4031,
+    "seed": 1,
+    "final_label": "Tree_Swallow"
+  },
+  {
+    "image_id": 4032,
+    "seed": 1,
+    "final_label": "Tree_Swallow"
+  },
+  {
+    "image_id": 4033,
+    "seed": 1,
+    "final_label": "Tree_Swallow"
+  },
+  {
+    "image_id": 4034,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4035,
+    "seed": 1,
+    "final_label": "Tree_Swallow"
+  },
+  {
+    "image_id": 4036,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4037,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4038,
+    "seed": 1,
+    "final_label": "Eastern_Towhee"
+  },
+  {
+    "image_id": 4039,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4040,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4041,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4042,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4043,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4044,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4045,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 4046,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4047,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4048,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4049,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4050,
+    "seed": 1,
+    "final_label": "Marsh_Wren"
+  },
+  {
+    "image_id": 4051,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4052,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4053,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4054,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4055,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4056,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4057,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4058,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4059,
+    "seed": 1,
+    "final_label": "Tree_Swallow"
+  },
+  {
+    "image_id": 4060,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4061,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4062,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4063,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4064,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4065,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4066,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4067,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4068,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4069,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4070,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4071,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4072,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4073,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4074,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4075,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4076,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4077,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 4078,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4079,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4080,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4081,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4082,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4083,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4084,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4085,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4086,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4087,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4088,
+    "seed": 1,
+    "final_label": "Tree_Swallow"
+  },
+  {
+    "image_id": 4089,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4090,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4091,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4092,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4093,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4094,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4095,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4096,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4097,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  },
+  {
+    "image_id": 4098,
+    "seed": 1,
+    "final_label": "Cliff_Swallow"
+  },
+  {
+    "image_id": 4099,
+    "seed": 1,
+    "final_label": "Barn_Swallow"
+  }
+]

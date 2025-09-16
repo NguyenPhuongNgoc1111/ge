@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 3300,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3301,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3302,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3303,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3304,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3305,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3306,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3307,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3308,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3309,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3310,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3311,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3312,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3313,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3314,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3315,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3316,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3317,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3318,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3319,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3320,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3321,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3322,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3323,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3324,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3325,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3326,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3327,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3328,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3329,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3330,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3331,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3332,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3333,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3334,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3335,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3336,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3337,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3338,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3339,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3340,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3341,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3342,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3343,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3344,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3345,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3346,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3347,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3348,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3349,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3350,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3351,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3352,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3353,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3354,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3355,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3356,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3357,
+    "seed": 1,
+    "final_label": "Great_Grey_Shrike"
+  },
+  {
+    "image_id": 3358,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3359,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3360,
+    "seed": 1,
+    "final_label": "Horned_Lark"
+  },
+  {
+    "image_id": 3361,
+    "seed": 1,
+    "final_label": "Baird_Sparrow"
+  },
+  {
+    "image_id": 3362,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3363,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3364,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3365,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3366,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3367,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3368,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3369,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3370,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3371,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3372,
+    "seed": 1,
+    "final_label": "Baird_Sparrow"
+  },
+  {
+    "image_id": 3373,
+    "seed": 1,
+    "final_label": "Baird_Sparrow"
+  },
+  {
+    "image_id": 3374,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3375,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3376,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3377,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3378,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3379,
+    "seed": 1,
+    "final_label": "Baird_Sparrow"
+  },
+  {
+    "image_id": 3380,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3381,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3382,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3383,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3384,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3385,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3386,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3387,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3388,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3389,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3390,
+    "seed": 1,
+    "final_label": "White_crowned_Sparrow"
+  },
+  {
+    "image_id": 3391,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3392,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3393,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3394,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3395,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3396,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3397,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3398,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  },
+  {
+    "image_id": 3399,
+    "seed": 1,
+    "final_label": "Black_throated_Sparrow"
+  }
+]

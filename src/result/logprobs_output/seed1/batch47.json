@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 4600,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4601,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4602,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4603,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4604,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4605,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4606,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4607,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4608,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4609,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4610,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4611,
+    "seed": 1,
+    "final_label": "Gray_Catbird"
+  },
+  {
+    "image_id": 4612,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4613,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4614,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4615,
+    "seed": 1,
+    "final_label": "Red_eyed_Vireo"
+  },
+  {
+    "image_id": 4616,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4617,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4618,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4619,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4620,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4621,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4622,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4623,
+    "seed": 1,
+    "final_label": "Philadelphia_Vireo"
+  },
+  {
+    "image_id": 4624,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4625,
+    "seed": 1,
+    "final_label": "Gray_Catbird"
+  },
+  {
+    "image_id": 4626,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4627,
+    "seed": 1,
+    "final_label": "Philadelphia_Vireo"
+  },
+  {
+    "image_id": 4628,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4629,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4630,
+    "seed": 1,
+    "final_label": "Tennessee_Warbler"
+  },
+  {
+    "image_id": 4631,
+    "seed": 1,
+    "final_label": "Tennessee_Warbler"
+  },
+  {
+    "image_id": 4632,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4633,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4634,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4635,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4636,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4637,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4638,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4639,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4640,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4641,
+    "seed": 1,
+    "final_label": "Philadelphia_Vireo"
+  },
+  {
+    "image_id": 4642,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4643,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4644,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4645,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4646,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4647,
+    "seed": 1,
+    "final_label": "Orange_crowned_Warbler"
+  },
+  {
+    "image_id": 4648,
+    "seed": 1,
+    "final_label": "Blue_headed_Vireo"
+  },
+  {
+    "image_id": 4649,
+    "seed": 1,
+    "final_label": "Yellow_Warbler"
+  },
+  {
+    "image_id": 4650,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4651,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4652,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4653,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4654,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4655,
+    "seed": 1,
+    "final_label": "Nashville_Warbler"
+  },
+  {
+    "image_id": 4656,
+    "seed": 1,
+    "final_label": "Orange_crowned_Warbler"
+  },
+  {
+    "image_id": 4657,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4658,
+    "seed": 1,
+    "final_label": "Orange_crowned_Warbler"
+  },
+  {
+    "image_id": 4659,
+    "seed": 1,
+    "final_label": "Yellow_Warbler"
+  },
+  {
+    "image_id": 4660,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4661,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4662,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4663,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4664,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4665,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4666,
+    "seed": 1,
+    "final_label": "Orange_crowned_Warbler"
+  },
+  {
+    "image_id": 4667,
+    "seed": 1,
+    "final_label": "Nashville_Warbler"
+  },
+  {
+    "image_id": 4668,
+    "seed": 1,
+    "final_label": "Philadelphia_Vireo"
+  },
+  {
+    "image_id": 4669,
+    "seed": 1,
+    "final_label": "Blue_winged_Warbler"
+  },
+  {
+    "image_id": 4670,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4671,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4672,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4673,
+    "seed": 1,
+    "final_label": "Philadelphia_Vireo"
+  },
+  {
+    "image_id": 4674,
+    "seed": 1,
+    "final_label": "Philadelphia_Vireo"
+  },
+  {
+    "image_id": 4675,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 4676,
+    "seed": 1,
+    "final_label": "Yellow_Warbler"
+  },
+  {
+    "image_id": 4677,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4678,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4679,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4680,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4681,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4682,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4683,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4684,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4685,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4686,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4687,
+    "seed": 1,
+    "final_label": "American_Redstart"
+  },
+  {
+    "image_id": 4688,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4689,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4690,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4691,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4692,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4693,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4694,
+    "seed": 1,
+    "final_label": "Nashville_Warbler"
+  },
+  {
+    "image_id": 4695,
+    "seed": 1,
+    "final_label": "Philadelphia_Vireo"
+  },
+  {
+    "image_id": 4696,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4697,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4698,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4699,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  }
+]

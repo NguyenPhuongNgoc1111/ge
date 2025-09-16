@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 900,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 901,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 902,
+    "seed": 1,
+    "final_label": "Bank_Swallow"
+  },
+  {
+    "image_id": 903,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 904,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 905,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 906,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 907,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 908,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 909,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 910,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 911,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 912,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 913,
+    "seed": 1,
+    "final_label": "Gray_Kingbird"
+  },
+  {
+    "image_id": 914,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 915,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 916,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 917,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 918,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 919,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 920,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 921,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 922,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 923,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 924,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 925,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 926,
+    "seed": 1,
+    "final_label": "Gray_Catbird"
+  },
+  {
+    "image_id": 927,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 928,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 929,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 930,
+    "seed": 1,
+    "final_label": "Black_billed_Cuckoo"
+  },
+  {
+    "image_id": 931,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 932,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 933,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 934,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 935,
+    "seed": 1,
+    "final_label": "Gray_Catbird"
+  },
+  {
+    "image_id": 936,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 937,
+    "seed": 1,
+    "final_label": "Geococcyx"
+  },
+  {
+    "image_id": 938,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 939,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 940,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 941,
+    "seed": 1,
+    "final_label": "Black_capped_Vireo"
+  },
+  {
+    "image_id": 942,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 943,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 944,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 945,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 946,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 947,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 948,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 949,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 950,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 951,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 952,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 953,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 954,
+    "seed": 1,
+    "final_label": "Gray_Catbird"
+  },
+  {
+    "image_id": 955,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 956,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 957,
+    "seed": 1,
+    "final_label": "Mangrove_Cuckoo"
+  },
+  {
+    "image_id": 958,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 959,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 960,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 961,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 962,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 963,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 964,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 965,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 966,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 967,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 968,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 969,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 970,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 971,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 972,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 973,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 974,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 975,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 976,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 977,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 978,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 979,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 980,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 981,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 982,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 983,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 984,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 985,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 986,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 987,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 988,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 989,
+    "seed": 1,
+    "final_label": "Yellow_billed_Cuckoo"
+  },
+  {
+    "image_id": 990,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 991,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 992,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 993,
+    "seed": 1,
+    "final_label": "Evening_Grosbeak"
+  },
+  {
+    "image_id": 994,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 995,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 996,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 997,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 998,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 999,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  }
+]

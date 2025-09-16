@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 1700,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1701,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1702,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1703,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1704,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1705,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1706,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1707,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1708,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1709,
+    "seed": 1,
+    "final_label": "Rose_breasted_Grosbeak"
+  },
+  {
+    "image_id": 1710,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1711,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1712,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1713,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1714,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1715,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1716,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1717,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1718,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1719,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1720,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1721,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1722,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1723,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1724,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1725,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1726,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1727,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1728,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1729,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1730,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1731,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1732,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1733,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1734,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1735,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1736,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1737,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1738,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1739,
+    "seed": 1,
+    "final_label": "Pigeon_Guillemot"
+  },
+  {
+    "image_id": 1740,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1741,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1742,
+    "seed": 1,
+    "final_label": "Ring_billed_Gull"
+  },
+  {
+    "image_id": 1743,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1744,
+    "seed": 1,
+    "final_label": "Ring_billed_Gull"
+  },
+  {
+    "image_id": 1745,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1746,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1747,
+    "seed": 1,
+    "final_label": "Heermann_Gull"
+  },
+  {
+    "image_id": 1748,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1749,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1750,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1751,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1752,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1753,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 1754,
+    "seed": 1,
+    "final_label": "Ring_billed_Gull"
+  },
+  {
+    "image_id": 1755,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1756,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1757,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1758,
+    "seed": 1,
+    "final_label": "Ring_billed_Gull"
+  },
+  {
+    "image_id": 1759,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1760,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1761,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1762,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1763,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1764,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1765,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1766,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1767,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1768,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1769,
+    "seed": 1,
+    "final_label": "California_Gull"
+  },
+  {
+    "image_id": 1770,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1771,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1772,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1773,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1774,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1775,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1776,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1777,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1778,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1779,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1780,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1781,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1782,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1783,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1784,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1785,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1786,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1787,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1788,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1789,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1790,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1791,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1792,
+    "seed": 1,
+    "final_label": "Herring_Gull"
+  },
+  {
+    "image_id": 1793,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1794,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1795,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1796,
+    "seed": 1,
+    "final_label": "Western_Gull"
+  },
+  {
+    "image_id": 1797,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1798,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  },
+  {
+    "image_id": 1799,
+    "seed": 1,
+    "final_label": "Glaucous_winged_Gull"
+  }
+]

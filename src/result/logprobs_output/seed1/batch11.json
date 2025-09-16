@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 1000,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1001,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1002,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1003,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1004,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1005,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1006,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1007,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1008,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1009,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1010,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1011,
+    "seed": 1,
+    "final_label": "Rock_Wren"
+  },
+  {
+    "image_id": 1012,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1013,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1014,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1015,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1016,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1017,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1018,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1019,
+    "seed": 1,
+    "final_label": "Gray_crowned_Rosy_Finch"
+  },
+  {
+    "image_id": 1020,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1021,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1022,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1023,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1024,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1025,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1026,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1027,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1028,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1029,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1030,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1031,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1032,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1033,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1034,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1035,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1036,
+    "seed": 1,
+    "final_label": "House_Sparrow"
+  },
+  {
+    "image_id": 1037,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1038,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1039,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1040,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1041,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1042,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1043,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1044,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1045,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1046,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1047,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1048,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1049,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 1050,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1051,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1052,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1053,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1054,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1055,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1056,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1057,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1058,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1059,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1060,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1061,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1062,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1063,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1064,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1065,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1066,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1067,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1068,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1069,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1070,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1071,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1072,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1073,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1074,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1075,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1076,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1077,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1078,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1079,
+    "seed": 1,
+    "final_label": "Northern_Flicker"
+  },
+  {
+    "image_id": 1080,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1081,
+    "seed": 1,
+    "final_label": "Sayornis"
+  },
+  {
+    "image_id": 1082,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1083,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1084,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1085,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1086,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1087,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1088,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1089,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1090,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1091,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1092,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1093,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1094,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1095,
+    "seed": 1,
+    "final_label": "Acadian_Flycatcher"
+  },
+  {
+    "image_id": 1096,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 1097,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1098,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1099,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  }
+]

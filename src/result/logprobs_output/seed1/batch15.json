@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 1400,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1401,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1402,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1403,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1404,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1405,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1406,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1407,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1408,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1409,
+    "seed": 1,
+    "final_label": "American_Goldfinch"
+  },
+  {
+    "image_id": 1410,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1411,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1412,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1413,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1414,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1415,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1416,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1417,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1418,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1419,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1420,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1421,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1422,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1423,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1424,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1425,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1426,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1427,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1428,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1429,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1430,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1431,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1432,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1433,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1434,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1435,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1436,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1437,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1438,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1439,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 1440,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1441,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1442,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1443,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1444,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1445,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1446,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1447,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1448,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1449,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1450,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1451,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1452,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1453,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1454,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1455,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1456,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1457,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 1458,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1459,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1460,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 1461,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 1462,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1463,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1464,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1465,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1466,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 1467,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1468,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1469,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 1470,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1471,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1472,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1473,
+    "seed": 1,
+    "final_label": "Horned_Grebe"
+  },
+  {
+    "image_id": 1474,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1475,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1476,
+    "seed": 1,
+    "final_label": "Horned_Grebe"
+  },
+  {
+    "image_id": 1477,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1478,
+    "seed": 1,
+    "final_label": "Horned_Grebe"
+  },
+  {
+    "image_id": 1479,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1480,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1481,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1482,
+    "seed": 1,
+    "final_label": "Pied_billed_Grebe"
+  },
+  {
+    "image_id": 1483,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1484,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1485,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1486,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1487,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1488,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1489,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1490,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1491,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1492,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1493,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1494,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1495,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1496,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1497,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1498,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  },
+  {
+    "image_id": 1499,
+    "seed": 1,
+    "final_label": "Eared_Grebe"
+  }
+]

@@ -1,0 +1,33 @@
+Run started at: 2025-09-12 15:29:06
+Run started at: 2025-09-12 15:29:54
+
+Number of Unknown predictions: 5654 (94.33%)
+
+=========================== Full Label   full_weak_prompt ===================================
+Accuracy (including Unknown): 0.0414 (248/5994)
+Accuracy (excluding Unknown): 0.7294 (248/340)
+Saved: result/Visualize/confusion_matrix_full.png
+Run started at: 2025-09-12 15:32:47
+
+Number of Unknown predictions: 48 (0.80%)
+
+=========================== Full Label   full_weak_prompt ===================================
+Accuracy (including Unknown): 0.6635 (3977/5994)
+Accuracy (excluding Unknown): 0.6689 (3977/5946)
+Saved: result/Visualize/confusion_matrix_full.png
+Run started at: 2025-09-12 15:35:23
+
+Number of Unknown predictions: 16 (0.27%)
+
+=========================== Full Label   weak_full_prompt ===================================
+Accuracy (including Unknown): 0.6311 (3783/5994)
+Accuracy (excluding Unknown): 0.6328 (3783/5978)
+Saved: result/Visualize/confusion_matrix_full.png
+Run started at: 2025-09-14 00:22:47
+
+Number of Unknown predictions: 60 (1.00%)
+
+=========================== Full Label   weak_full_prompt ===================================
+Accuracy (including Unknown): 0.6964 (4174/5994)
+Accuracy (excluding Unknown): 0.7034 (4174/5934)
+Saved: result/Visualize/confusion_matrix_full.png

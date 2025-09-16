@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 4900,
+    "seed": 1,
+    "final_label": "Black_throated_Blue_Warbler"
+  },
+  {
+    "image_id": 4901,
+    "seed": 1,
+    "final_label": "Black_and_white_Warbler"
+  },
+  {
+    "image_id": 4902,
+    "seed": 1,
+    "final_label": "Black_and_white_Warbler"
+  },
+  {
+    "image_id": 4903,
+    "seed": 1,
+    "final_label": "Black_throated_Blue_Warbler"
+  },
+  {
+    "image_id": 4904,
+    "seed": 1,
+    "final_label": "Cerulean_Warbler"
+  },
+  {
+    "image_id": 4905,
+    "seed": 1,
+    "final_label": "Warbling_Vireo"
+  },
+  {
+    "image_id": 4906,
+    "seed": 1,
+    "final_label": "Cerulean_Warbler"
+  },
+  {
+    "image_id": 4907,
+    "seed": 1,
+    "final_label": "Black_and_white_Warbler"
+  },
+  {
+    "image_id": 4908,
+    "seed": 1,
+    "final_label": "Cerulean_Warbler"
+  },
+  {
+    "image_id": 4909,
+    "seed": 1,
+    "final_label": "Cerulean_Warbler"
+  },
+  {
+    "image_id": 4910,
+    "seed": 1,
+    "final_label": "Cerulean_Warbler"
+  },
+  {
+    "image_id": 4911,
+    "seed": 1,
+    "final_label": "Black_and_white_Warbler"
+  },
+  {
+    "image_id": 4912,
+    "seed": 1,
+    "final_label": "Black_throated_Blue_Warbler"
+  },
+  {
+    "image_id": 4913,
+    "seed": 1,
+    "final_label": "Cerulean_Warbler"
+  },
+  {
+    "image_id": 4914,
+    "seed": 1,
+    "final_label": "Cerulean_Warbler"
+  },
+  {
+    "image_id": 4915,
+    "seed": 1,
+    "final_label": "Cerulean_Warbler"
+  },
+  {
+    "image_id": 4916,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4917,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4918,
+    "seed": 1,
+    "final_label": "Blue_winged_Warbler"
+  },
+  {
+    "image_id": 4919,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4920,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4921,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4922,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4923,
+    "seed": 1,
+    "final_label": "Magnolia_Warbler"
+  },
+  {
+    "image_id": 4924,
+    "seed": 1,
+    "final_label": "Ruby_throated_Hummingbird"
+  },
+  {
+    "image_id": 4925,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4926,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4927,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4928,
+    "seed": 1,
+    "final_label": "Blue_winged_Warbler"
+  },
+  {
+    "image_id": 4929,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4930,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4931,
+    "seed": 1,
+    "final_label": "Myrtle_Warbler"
+  },
+  {
+    "image_id": 4932,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4933,
+    "seed": 1,
+    "final_label": "Blue_winged_Warbler"
+  },
+  {
+    "image_id": 4934,
+    "seed": 1,
+    "final_label": "Magnolia_Warbler"
+  },
+  {
+    "image_id": 4935,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4936,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4937,
+    "seed": 1,
+    "final_label": "Tennessee_Warbler"
+  },
+  {
+    "image_id": 4938,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4939,
+    "seed": 1,
+    "final_label": "Blue_winged_Warbler"
+  },
+  {
+    "image_id": 4940,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4941,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4942,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4943,
+    "seed": 1,
+    "final_label": "Tennessee_Warbler"
+  },
+  {
+    "image_id": 4944,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4945,
+    "seed": 1,
+    "final_label": "Chestnut_sided_Warbler"
+  },
+  {
+    "image_id": 4946,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4947,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4948,
+    "seed": 1,
+    "final_label": "Unknown"
+  },
+  {
+    "image_id": 4949,
+    "seed": 1,
+    "final_label": "Tennessee_Warbler"
+  },
+  {
+    "image_id": 4950,
+    "seed": 1,
+    "final_label": "Nashville_Warbler"
+  },
+  {
+    "image_id": 4951,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4952,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4953,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4954,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4955,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4956,
+    "seed": 1,
+    "final_label": "Blue_winged_Warbler"
+  },
+  {
+    "image_id": 4957,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4958,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4959,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4960,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4961,
+    "seed": 1,
+    "final_label": "Myrtle_Warbler"
+  },
+  {
+    "image_id": 4962,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4963,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4964,
+    "seed": 1,
+    "final_label": "Nashville_Warbler"
+  },
+  {
+    "image_id": 4965,
+    "seed": 1,
+    "final_label": "Yellow_throated_Vireo"
+  },
+  {
+    "image_id": 4966,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4967,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4968,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4969,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4970,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4971,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4972,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4973,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4974,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4975,
+    "seed": 1,
+    "final_label": "Golden_winged_Warbler"
+  },
+  {
+    "image_id": 4976,
+    "seed": 1,
+    "final_label": "Yellow_Warbler"
+  },
+  {
+    "image_id": 4977,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4978,
+    "seed": 1,
+    "final_label": "Kentucky_Warbler"
+  },
+  {
+    "image_id": 4979,
+    "seed": 1,
+    "final_label": "Baltimore_Oriole"
+  },
+  {
+    "image_id": 4980,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4981,
+    "seed": 1,
+    "final_label": "Wilson_Warbler"
+  },
+  {
+    "image_id": 4982,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4983,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4984,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4985,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4986,
+    "seed": 1,
+    "final_label": "Yellow_Warbler"
+  },
+  {
+    "image_id": 4987,
+    "seed": 1,
+    "final_label": "Kentucky_Warbler"
+  },
+  {
+    "image_id": 4988,
+    "seed": 1,
+    "final_label": "Nashville_Warbler"
+  },
+  {
+    "image_id": 4989,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4990,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4991,
+    "seed": 1,
+    "final_label": "Yellow_Warbler"
+  },
+  {
+    "image_id": 4992,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4993,
+    "seed": 1,
+    "final_label": "Kentucky_Warbler"
+  },
+  {
+    "image_id": 4994,
+    "seed": 1,
+    "final_label": "Tennessee_Warbler"
+  },
+  {
+    "image_id": 4995,
+    "seed": 1,
+    "final_label": "Kentucky_Warbler"
+  },
+  {
+    "image_id": 4996,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4997,
+    "seed": 1,
+    "final_label": "Kentucky_Warbler"
+  },
+  {
+    "image_id": 4998,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  },
+  {
+    "image_id": 4999,
+    "seed": 1,
+    "final_label": "Hooded_Warbler"
+  }
+]

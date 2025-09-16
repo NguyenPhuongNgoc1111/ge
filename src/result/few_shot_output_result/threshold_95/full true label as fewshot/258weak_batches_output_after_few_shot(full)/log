@@ -1,0 +1,131 @@
+Run started at: 2025-09-13 07:41:57
+Classify with 258imgs fewshot, similarity threshold=0.95, top k = 3 
+
+=== Processing all batches for seed 1 ===
+Seed 1 batch 1/60 (images from 0 to 99)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch1.npy
+Seed 1 batch 2/60 (images from 100 to 199)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch2.npy
+Seed 1 batch 3/60 (images from 200 to 299)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch3.npy
+Seed 1 batch 4/60 (images from 300 to 399)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch4.npy
+Seed 1 batch 5/60 (images from 400 to 499)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch5.npy
+Seed 1 batch 6/60 (images from 500 to 599)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch6.npy
+Seed 1 batch 7/60 (images from 600 to 699)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch7.npy
+Seed 1 batch 8/60 (images from 700 to 799)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch8.npy
+Seed 1 batch 9/60 (images from 800 to 899)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch9.npy
+Seed 1 batch 10/60 (images from 900 to 999)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch10.npy
+Seed 1 batch 11/60 (images from 1000 to 1099)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch11.npy
+Seed 1 batch 12/60 (images from 1100 to 1199)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch12.npy
+Seed 1 batch 13/60 (images from 1200 to 1299)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch13.npy
+Seed 1 batch 14/60 (images from 1300 to 1399)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch14.npy
+Seed 1 batch 15/60 (images from 1400 to 1499)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch15.npy
+Seed 1 batch 16/60 (images from 1500 to 1599)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch16.npy
+Seed 1 batch 17/60 (images from 1600 to 1699)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch17.npy
+Seed 1 batch 18/60 (images from 1700 to 1799)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch18.npy
+Seed 1 batch 19/60 (images from 1800 to 1899)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch19.npy
+Seed 1 batch 20/60 (images from 1900 to 1999)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch20.npy
+Seed 1 batch 21/60 (images from 2000 to 2099)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch21.npy
+Seed 1 batch 22/60 (images from 2100 to 2199)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch22.npy
+Seed 1 batch 23/60 (images from 2200 to 2299)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch23.npy
+Seed 1 batch 24/60 (images from 2300 to 2399)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch24.npy
+Seed 1 batch 25/60 (images from 2400 to 2499)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch25.npy
+Seed 1 batch 26/60 (images from 2500 to 2599)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch26.npy
+Seed 1 batch 27/60 (images from 2600 to 2699)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch27.npy
+Seed 1 batch 28/60 (images from 2700 to 2799)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch28.npy
+Seed 1 batch 29/60 (images from 2800 to 2899)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch29.npy
+Seed 1 batch 30/60 (images from 2900 to 2999)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch30.npy
+Seed 1 batch 31/60 (images from 3000 to 3099)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch31.npy
+Seed 1 batch 32/60 (images from 3100 to 3199)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch32.npy
+Seed 1 batch 33/60 (images from 3200 to 3299)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch33.npy
+Seed 1 batch 34/60 (images from 3300 to 3399)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch34.npy
+Seed 1 batch 35/60 (images from 3400 to 3499)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch35.npy
+Seed 1 batch 36/60 (images from 3500 to 3599)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch36.npy
+Seed 1 batch 37/60 (images from 3600 to 3699)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch37.npy
+Seed 1 batch 38/60 (images from 3700 to 3799)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch38.npy
+Seed 1 batch 39/60 (images from 3800 to 3899)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch39.npy
+Seed 1 batch 40/60 (images from 3900 to 3999)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch40.npy
+Seed 1 batch 41/60 (images from 4000 to 4099)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch41.npy
+Seed 1 batch 42/60 (images from 4100 to 4199)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch42.npy
+Seed 1 batch 43/60 (images from 4200 to 4299)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch43.npy
+Seed 1 batch 44/60 (images from 4300 to 4399)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch44.npy
+Seed 1 batch 45/60 (images from 4400 to 4499)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch45.npy
+Seed 1 batch 46/60 (images from 4500 to 4599)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch46.npy
+Seed 1 batch 47/60 (images from 4600 to 4699)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch47.npy
+Seed 1 batch 48/60 (images from 4700 to 4799)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch48.npy
+Seed 1 batch 49/60 (images from 4800 to 4899)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch49.npy
+Seed 1 batch 50/60 (images from 4900 to 4999)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch50.npy
+Seed 1 batch 51/60 (images from 5000 to 5099)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch51.npy
+Seed 1 batch 52/60 (images from 5100 to 5199)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch52.npy
+Seed 1 batch 53/60 (images from 5200 to 5299)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch53.npy
+Seed 1 batch 54/60 (images from 5300 to 5399)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch54.npy
+Seed 1 batch 55/60 (images from 5400 to 5499)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch55.npy
+Seed 1 batch 56/60 (images from 5500 to 5599)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch56.npy
+Seed 1 batch 57/60 (images from 5600 to 5699)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch57.npy
+Seed 1 batch 58/60 (images from 5700 to 5799)
+[Seed 1] Image 5735 - Attempt 1/5 error: 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL'}}
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch58.npy
+Seed 1 batch 59/60 (images from 5800 to 5899)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch59.npy
+Seed 1 batch 60/60 (images from 5900 to 5993)
+Saving batch to: result/258weak_batches_output_after_few_shot(full)/258weak_batches_output_after_few_shot(full)_seed1/seed1_batch60.npy
+
+Merging all batch files for final output...
+[Seed 1] Found 60 batch files
+[Seed 1] Saved merged .npy file → result/258weak_labels_after_few_shot(full)_seed1.npy
+
+Done

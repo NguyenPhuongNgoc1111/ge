@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 3700,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3701,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3702,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3703,
+    "seed": 1,
+    "final_label": "Le_Conte_Sparrow"
+  },
+  {
+    "image_id": 3704,
+    "seed": 1,
+    "final_label": "Field_Sparrow"
+  },
+  {
+    "image_id": 3705,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3706,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3707,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3708,
+    "seed": 1,
+    "final_label": "Le_Conte_Sparrow"
+  },
+  {
+    "image_id": 3709,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3710,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3711,
+    "seed": 1,
+    "final_label": "Seaside_Sparrow"
+  },
+  {
+    "image_id": 3712,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3713,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3714,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3715,
+    "seed": 1,
+    "final_label": "Field_Sparrow"
+  },
+  {
+    "image_id": 3716,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3717,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3718,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3719,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3720,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3721,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3722,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3723,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3724,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3725,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3726,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3727,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3728,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3729,
+    "seed": 1,
+    "final_label": "Brewer_Sparrow"
+  },
+  {
+    "image_id": 3730,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3731,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3732,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3733,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3734,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3735,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3736,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3737,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3738,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3739,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3740,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3741,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3742,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3743,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3744,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3745,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3746,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3747,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3748,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3749,
+    "seed": 1,
+    "final_label": "Seaside_Sparrow"
+  },
+  {
+    "image_id": 3750,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3751,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3752,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3753,
+    "seed": 1,
+    "final_label": "Chipping_Sparrow"
+  },
+  {
+    "image_id": 3754,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3755,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3756,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3757,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 3758,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3759,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3760,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3761,
+    "seed": 1,
+    "final_label": "Seaside_Sparrow"
+  },
+  {
+    "image_id": 3762,
+    "seed": 1,
+    "final_label": "Fox_Sparrow"
+  },
+  {
+    "image_id": 3763,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3764,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3765,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3766,
+    "seed": 1,
+    "final_label": "Loggerhead_Shrike"
+  },
+  {
+    "image_id": 3767,
+    "seed": 1,
+    "final_label": "House_Sparrow"
+  },
+  {
+    "image_id": 3768,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3769,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3770,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3771,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3772,
+    "seed": 1,
+    "final_label": "Bewick_Wren"
+  },
+  {
+    "image_id": 3773,
+    "seed": 1,
+    "final_label": "Seaside_Sparrow"
+  },
+  {
+    "image_id": 3774,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3775,
+    "seed": 1,
+    "final_label": "Nelson_Sharp_tailed_Sparrow"
+  },
+  {
+    "image_id": 3776,
+    "seed": 1,
+    "final_label": "Field_Sparrow"
+  },
+  {
+    "image_id": 3777,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 3778,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3779,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3780,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3781,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3782,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3783,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3784,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3785,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3786,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3787,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3788,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3789,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3790,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3791,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3792,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3793,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3794,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3795,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 3796,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3797,
+    "seed": 1,
+    "final_label": "Savannah_Sparrow"
+  },
+  {
+    "image_id": 3798,
+    "seed": 1,
+    "final_label": "Grasshopper_Sparrow"
+  },
+  {
+    "image_id": 3799,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  }
+]

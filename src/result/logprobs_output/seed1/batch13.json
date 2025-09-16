@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 1200,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1201,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1202,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1203,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1204,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1205,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1206,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1207,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1208,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1209,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1210,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1211,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1212,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1213,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1214,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1215,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1216,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1217,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1218,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1219,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1220,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1221,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1222,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1223,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1224,
+    "seed": 1,
+    "final_label": "Tropical_Kingbird"
+  },
+  {
+    "image_id": 1225,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1226,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1227,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1228,
+    "seed": 1,
+    "final_label": "Mockingbird"
+  },
+  {
+    "image_id": 1229,
+    "seed": 1,
+    "final_label": "Scissor_tailed_Flycatcher"
+  },
+  {
+    "image_id": 1230,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1231,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1232,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1233,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1234,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1235,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1236,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1237,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1238,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1239,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1240,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1241,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1242,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1243,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1244,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1245,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1246,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1247,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1248,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1249,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1250,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1251,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1252,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1253,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1254,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1255,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1256,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1257,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1258,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1259,
+    "seed": 1,
+    "final_label": "Vermilion_Flycatcher"
+  },
+  {
+    "image_id": 1260,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1261,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1262,
+    "seed": 1,
+    "final_label": "Great_Crested_Flycatcher"
+  },
+  {
+    "image_id": 1263,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1264,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1265,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1266,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1267,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1268,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1269,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1270,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1271,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1272,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1273,
+    "seed": 1,
+    "final_label": "Prothonotary_Warbler"
+  },
+  {
+    "image_id": 1274,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1275,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1276,
+    "seed": 1,
+    "final_label": "Yellow_bellied_Flycatcher"
+  },
+  {
+    "image_id": 1277,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1278,
+    "seed": 1,
+    "final_label": "Yellow_bellied_Flycatcher"
+  },
+  {
+    "image_id": 1279,
+    "seed": 1,
+    "final_label": "Yellow_bellied_Flycatcher"
+  },
+  {
+    "image_id": 1280,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1281,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1282,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1283,
+    "seed": 1,
+    "final_label": "Yellow_bellied_Flycatcher"
+  },
+  {
+    "image_id": 1284,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1285,
+    "seed": 1,
+    "final_label": "Great_Crested_Flycatcher"
+  },
+  {
+    "image_id": 1286,
+    "seed": 1,
+    "final_label": "Least_Flycatcher"
+  },
+  {
+    "image_id": 1287,
+    "seed": 1,
+    "final_label": "Yellow_Warbler"
+  },
+  {
+    "image_id": 1288,
+    "seed": 1,
+    "final_label": "Orange_crowned_Warbler"
+  },
+  {
+    "image_id": 1289,
+    "seed": 1,
+    "final_label": "Myrtle_Warbler"
+  },
+  {
+    "image_id": 1290,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1291,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1292,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1293,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1294,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1295,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1296,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1297,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1298,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  },
+  {
+    "image_id": 1299,
+    "seed": 1,
+    "final_label": "Frigatebird"
+  }
+]

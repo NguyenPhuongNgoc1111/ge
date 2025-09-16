@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 300,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 301,
+    "seed": 1,
+    "final_label": "Rusty_Blackbird"
+  },
+  {
+    "image_id": 302,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 303,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 304,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 305,
+    "seed": 1,
+    "final_label": "Rusty_Blackbird"
+  },
+  {
+    "image_id": 306,
+    "seed": 1,
+    "final_label": "Rusty_Blackbird"
+  },
+  {
+    "image_id": 307,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 308,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 309,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 310,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 311,
+    "seed": 1,
+    "final_label": "Rusty_Blackbird"
+  },
+  {
+    "image_id": 312,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 313,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 314,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 315,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 316,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 317,
+    "seed": 1,
+    "final_label": "Rusty_Blackbird"
+  },
+  {
+    "image_id": 318,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 319,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 320,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 321,
+    "seed": 1,
+    "final_label": "Gray_Catbird"
+  },
+  {
+    "image_id": 322,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 323,
+    "seed": 1,
+    "final_label": "Rusty_Blackbird"
+  },
+  {
+    "image_id": 324,
+    "seed": 1,
+    "final_label": "Rusty_Blackbird"
+  },
+  {
+    "image_id": 325,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 326,
+    "seed": 1,
+    "final_label": "Bronzed_Cowbird"
+  },
+  {
+    "image_id": 327,
+    "seed": 1,
+    "final_label": "Boat_tailed_Grackle"
+  },
+  {
+    "image_id": 328,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 329,
+    "seed": 1,
+    "final_label": "Brewer_Blackbird"
+  },
+  {
+    "image_id": 330,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 331,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 332,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 333,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 334,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 335,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 336,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 337,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 338,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 339,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 340,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 341,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 342,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 343,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 344,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 345,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 346,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 347,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 348,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 349,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 350,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 351,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 352,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 353,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 354,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 355,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 356,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 357,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 358,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 359,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 360,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 361,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 362,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 363,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 364,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 365,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 366,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 367,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 368,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 369,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 370,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 371,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 372,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 373,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 374,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 375,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 376,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 377,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 378,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 379,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 380,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 381,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 382,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 383,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 384,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 385,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 386,
+    "seed": 1,
+    "final_label": "Yellow_headed_Blackbird"
+  },
+  {
+    "image_id": 387,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 388,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 389,
+    "seed": 1,
+    "final_label": "Bobolink"
+  },
+  {
+    "image_id": 390,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 391,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 392,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 393,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 394,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 395,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 396,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 397,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 398,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  },
+  {
+    "image_id": 399,
+    "seed": 1,
+    "final_label": "Indigo_Bunting"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "image_id": 4400,
+    "seed": 1,
+    "final_label": "Forsters_Tern"
+  },
+  {
+    "image_id": 4401,
+    "seed": 1,
+    "final_label": "Least_Tern"
+  },
+  {
+    "image_id": 4402,
+    "seed": 1,
+    "final_label": "Common_Tern"
+  },
+  {
+    "image_id": 4403,
+    "seed": 1,
+    "final_label": "Least_Tern"
+  },
+  {
+    "image_id": 4404,
+    "seed": 1,
+    "final_label": "Least_Tern"
+  },
+  {
+    "image_id": 4405,
+    "seed": 1,
+    "final_label": "Least_Tern"
+  },
+  {
+    "image_id": 4406,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 4407,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4408,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4409,
+    "seed": 1,
+    "final_label": "House_Sparrow"
+  },
+  {
+    "image_id": 4410,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4411,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4412,
+    "seed": 1,
+    "final_label": "Chipping_Sparrow"
+  },
+  {
+    "image_id": 4413,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4414,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4415,
+    "seed": 1,
+    "final_label": "Brewer_Sparrow"
+  },
+  {
+    "image_id": 4416,
+    "seed": 1,
+    "final_label": "European_Goldfinch"
+  },
+  {
+    "image_id": 4417,
+    "seed": 1,
+    "final_label": "Field_Sparrow"
+  },
+  {
+    "image_id": 4418,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4419,
+    "seed": 1,
+    "final_label": "Purple_Finch"
+  },
+  {
+    "image_id": 4420,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4421,
+    "seed": 1,
+    "final_label": "Wilson_Warbler"
+  },
+  {
+    "image_id": 4422,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4423,
+    "seed": 1,
+    "final_label": "Chipping_Sparrow"
+  },
+  {
+    "image_id": 4424,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4425,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4426,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4427,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4428,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4429,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4430,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4431,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4432,
+    "seed": 1,
+    "final_label": "Field_Sparrow"
+  },
+  {
+    "image_id": 4433,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4434,
+    "seed": 1,
+    "final_label": "Orange_crowned_Warbler"
+  },
+  {
+    "image_id": 4435,
+    "seed": 1,
+    "final_label": "Green_tailed_Towhee"
+  },
+  {
+    "image_id": 4436,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4437,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4438,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4439,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4440,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4441,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4442,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4443,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4444,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4445,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4446,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4447,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4448,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4449,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4450,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4451,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4452,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4453,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4454,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4455,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4456,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4457,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4458,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4459,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4460,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4461,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4462,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4463,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4464,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4465,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4466,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4467,
+    "seed": 1,
+    "final_label": "Song_Sparrow"
+  },
+  {
+    "image_id": 4468,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4469,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4470,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4471,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4472,
+    "seed": 1,
+    "final_label": "American_Pipit"
+  },
+  {
+    "image_id": 4473,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4474,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4475,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4476,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4477,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4478,
+    "seed": 1,
+    "final_label": "Mockingbird"
+  },
+  {
+    "image_id": 4479,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4480,
+    "seed": 1,
+    "final_label": "Mockingbird"
+  },
+  {
+    "image_id": 4481,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4482,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4483,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4484,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4485,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4486,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4487,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4488,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4489,
+    "seed": 1,
+    "final_label": "Brewer_Sparrow"
+  },
+  {
+    "image_id": 4490,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4491,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4492,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4493,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4494,
+    "seed": 1,
+    "final_label": "Brown_Thrasher"
+  },
+  {
+    "image_id": 4495,
+    "seed": 1,
+    "final_label": "Sage_Thrasher"
+  },
+  {
+    "image_id": 4496,
+    "seed": 1,
+    "final_label": "Black_capped_Vireo"
+  },
+  {
+    "image_id": 4497,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4498,
+    "seed": 1,
+    "final_label": "White_eyed_Vireo"
+  },
+  {
+    "image_id": 4499,
+    "seed": 1,
+    "final_label": "Black_capped_Vireo"
+  }
+]
